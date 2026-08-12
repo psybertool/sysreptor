@@ -163,6 +163,19 @@
                     }
                 },
                 {
+                    "properties": {
+                        "type": {
+                            "const": "json"
+                        },
+                        "default": {
+                            "type": ["string", "null"]
+                        },
+                        "schema": {
+                            "type": ["object", "null"]
+                        }
+                    }
+                },
+                {
                     "required": ["properties"],
                     "properties": {
                         "type": {
